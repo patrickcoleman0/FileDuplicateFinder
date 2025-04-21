@@ -1,0 +1,17 @@
+__pycache__/
+
+.pytest_cache/
+.coverage
+htmlcov/
+CLAUDE.md
+AGENTS.md
+.claude
+*.egg-info
+# build outputs
+
+# python
+.dist-info/
+.venv/
+venv/
+*.pyc
+__pycache__/
