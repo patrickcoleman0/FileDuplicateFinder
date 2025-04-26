@@ -9,8 +9,14 @@ def main():
     args = parser.parse_args()
 
     groups = find_duplicates(args.path, algo=args.algo, include_hidden=args.hidden)
+    dup_count = 0
     for h, files in groups.items():
         if len(files) > 1:
+            dup_count += len(files)
             print(f"== {h} ==")
             for f in files:
                 print(f"  {f}")
+    if dup_count == 0:
+        print("No duplicates found.")
+        return 1
+    return 0
